@@ -13,6 +13,9 @@ This project presents a successful implementation of a car driving simulation, t
 [Test Data](https://github.com/JoeMartin98/Portfolio/tree/Dissertation/Dissertation/Test%20Data) 
 
 ### Robotics  
+[Presentation ](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/ROS%20Presentation.pdf)  
+[Script](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/commanding_velocity.py)  
+[ROS Package](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/ROS%20Code.zip)
 
 ### Image Processing  
 
