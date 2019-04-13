@@ -1,9 +1,6 @@
 # Joe Martin Portfolio
 
-## CV
-[Click here to view my CV!](https://github.com/JoeMartin98/Portfolio/blob/master/README.md)
-
-[Personal Project!](https://github.com/JoeMartin98/Portfolio/wiki/Joe-Martin-Portfolio#personal-projects)
+In my portfolio, you can find my [CV](https://github.com/JoeMartin98/Portfolio/blob/master/README.md), my [personal projects](https://github.com/JoeMartin98/Portfolio/wiki/Joe-Martin-Portfolio#personal-projects), and my [university work!](https://github.com/JoeMartin98/Portfolio/wiki/Joe-Martin-Portfolio#university)
 
 ## University
 ### Dissertation 
