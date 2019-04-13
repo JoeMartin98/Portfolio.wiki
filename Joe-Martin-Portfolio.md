@@ -26,7 +26,9 @@ This project presents a successful implementation of a car driving simulation, t
 
 ### Group Project  
 
-### Artificial Intelligence  
+### Artificial Intelligence 
+
+ 
 
 ## Personal Projects!  
 
