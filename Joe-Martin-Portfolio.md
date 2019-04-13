@@ -35,9 +35,10 @@ This project presents a successful implementation of a car driving simulation, t
 
 ## Personal Projects!    
 ### Sea horse Unity game    
-This was a quick project I did, over 2 days, to test out Animations, procedural generation and for use as general practise.   
+This was a quick project I did, over 2 days, to test out Animations, procedural generation and for use as general practise. In the game you control a 2D seahorse, and you have to defend yourself from the oncoming horde of crabs! Using your spin attack you can take enemies down, and also open stuck crabs in the seaweed to gain their tressure! All maps are random, and so are the number of enemies. Alongside that, when you're low on health, there is a random chance a unicorn will spawn and drop health.
 [Game](https://github.com/JoeMartin98/Portfolio/blob/master/SeaHorse/SeaHorseBuild.zip)  
 [Scripts](https://github.com/JoeMartin98/Portfolio/tree/master/SeaHorse/Scripts)  
+[Demo](https://youtu.be/dueDyNZzZXM)
 
 
 
