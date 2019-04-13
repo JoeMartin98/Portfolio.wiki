@@ -33,7 +33,11 @@ This project presents a successful implementation of a car driving simulation, t
 
  
 
-## Personal Projects!  
+## Personal Projects!    
+### Sea horse Unity game    
+This was a quick project I did, over 2 days, to test out Animations, procedural generation and for use as general practise.   
+[Game](https://github.com/JoeMartin98/Portfolio/blob/master/SeaHorse/SeaHorseBuild.zip)  
+[Scripts](https://github.com/JoeMartin98/Portfolio/tree/master/SeaHorse/Scripts)  
 
 
 
