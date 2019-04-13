@@ -12,9 +12,23 @@ This project presents a successful implementation of a car driving simulation, t
 [Scripts](https://github.com/JoeMartin98/Portfolio/tree/Dissertation/Dissertation/Scripts)  
 [Test Data](https://github.com/JoeMartin98/Portfolio/tree/Dissertation/Dissertation/Test%20Data) 
 
-### Robotics
+### Robotics  
 
-### Personal Projects!
+### Image Processing  
+
+### Procedural Content Generation  
+
+### Physics  
+
+### Advanced Games Programming  
+
+### Advanced Games Studies  
+
+### Group Project  
+
+### Artificial Intelligence  
+
+## Personal Projects!  
 
 
 
