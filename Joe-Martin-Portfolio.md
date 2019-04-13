@@ -5,6 +5,9 @@
 
 ## Projects
 ### Dissertation 
+An investigation into the effect of automation in vehicles on user perception and driving ability.
+Abstract -  
+This project presents a successful implementation of a car driving simulation, to test data on humans including reaction time, road position and more, with the variance of changing the cars automation states. This includes car sensors, collision detection and car forces. The test results gained from this experiment back the thesis that automation does not have a short-term impact on human perception and driving ability, but does conclude that such tests are hard to carry out in simulation due to the difference on how participants take the tasks seriously as it is not based in real-life. Research was done in both wheelchair and driving simulation, and driving states, to determine how the human brain perceives certain actions. There was also some research done into track design to improve the feasibility of the simulation and test results.     
 [Report](https://github.com/JoeMartin98/Portfolio/blob/Dissertation/Dissertation/Report.pdf)  
 [Scripts](https://github.com/JoeMartin98/Portfolio/tree/Dissertation/Dissertation/Scripts)  
 [Test Data](https://github.com/JoeMartin98/Portfolio/tree/Dissertation/Dissertation/Test%20Data)  
