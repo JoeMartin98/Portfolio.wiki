@@ -13,30 +13,32 @@ This project presents a successful implementation of a car driving simulation, t
 [Test Data](https://github.com/JoeMartin98/Portfolio/tree/Dissertation/Dissertation/Test%20Data) 
 
 ### Robotics  
-The following assignment brief was to write a script using ROS and Phython to program a TurtleBot robot to navigate around an environment to avoid obstacles and find coloured objects.
+The following assignment brief was to write a script using ROS and Phython to program a TurtleBot robot to navigate around an environment to avoid obstacles and find coloured objects.  
 [Presentation ](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/ROS%20Presentation.pdf)  
 [Script](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/commanding_velocity.py)  
 [ROS Package](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/ROS%20Code.zip)
 
 ### Image Processing 
+This assignment was to read images and then find shapes, and be able to smooth images.  
 [Scripts](https://github.com/JoeMartin98/Portfolio/tree/master/Image%20Processing)   
 [Results](https://github.com/JoeMartin98/Portfolio/blob/master/Image%20Processing/MARTIN_JOE_15596040.pdf)    
 
 ### Procedural Content Generation  
+For this I had to create a scene in Unity that was procedurally generated. The scene must have building, and some sort of movement.  
 
 ### Physics  
+The project here was to create a Fantasy Rugby Game using the PhysX library.  
 [Game](https://github.com/JoeMartin98/Portfolio/tree/master/Physics/Physics%20Game)  
 [Scripts](https://github.com/JoeMartin98/Portfolio/tree/master/Physics)  
 
 ### Advanced Games Programming  
+For this assignment I had to learn how to use the Urho3D engine, and the program a space combat game, that was mulitplayer and used boids.  
 
 ### Advanced Games Studies  
+This modules was split into two parts. Firstly I was in a group that took part in a panel discussion, the topic being Gaming communities. The second part was to write a game analysis. I chose to write about immersion in Dead by Daylight.  
 
 ### Group Project  
-
-### Artificial Intelligence 
-
- 
+The aim of this module was to create an artefact as a part of a group. The group was 4 people and we decided to create an educational game based on learning about the University of Lincoln.  
 
 ## Personal Projects!    
 ### Sea horse Unity game    
