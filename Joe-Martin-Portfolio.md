@@ -13,6 +13,7 @@ This project presents a successful implementation of a car driving simulation, t
 [Test Data](https://github.com/JoeMartin98/Portfolio/tree/Dissertation/Dissertation/Test%20Data) 
 
 ### Robotics  
+The following assignment brief was to write a script using ROS and Phython to program a TurtleBot robot to navigate around an environment to avoid obstacles and find coloured objects.
 [Presentation ](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/ROS%20Presentation.pdf)  
 [Script](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/commanding_velocity.py)  
 [ROS Package](https://github.com/JoeMartin98/Portfolio/blob/master/ROBOTICS/ROS%20Code.zip)
