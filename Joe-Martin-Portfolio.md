@@ -33,6 +33,9 @@ The project here was to create a Fantasy Rugby Game using the PhysX library.
 
 ### Advanced Games Programming  
 For this assignment I had to learn how to use the Urho3D engine, and the program a space combat game, that was mulitplayer and used boids.  
+[Scripts](https://github.com/JoeMartin98/Portfolio/tree/master/Advanced%20Games%20Studies/Scripts)    
+[Report](https://github.com/JoeMartin98/Portfolio/blob/master/Advanced%20Games%20Studies/Report.pdf)  
+[Demo](https://www.youtube.com/watch?v=VFnq1CcB9dg)  
 
 ### Advanced Games Studies  
 This modules was split into two parts. Firstly I was in a group that took part in a panel discussion, the topic being Gaming communities. The second part was to write a game analysis. I chose to write about immersion in Dead by Daylight.  
