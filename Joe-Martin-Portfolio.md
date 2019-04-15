@@ -24,7 +24,7 @@ This assignment was to read images and then find shapes, and be able to smooth i
 [Results](https://github.com/JoeMartin98/Portfolio/blob/master/Image%20Processing/MARTIN_JOE_15596040.pdf)    
 
 ### Procedural Content Generation  
-For this I had to create a scene in Unity that was procedurally generated. The scene must have building, and some sort of movement.  
+For this I had to create a scene in Unity that was procedurally generated. The scene must have building, and some sort of movement.  WIP
 
 ### Physics  
 The project here was to create a Fantasy Rugby Game using the PhysX library.  
