@@ -29,7 +29,8 @@ For this I had to create a scene in Unity that was procedurally generated. The s
 ### Physics  
 The project here was to create a Fantasy Rugby Game using the PhysX library.  
 [Game](https://github.com/JoeMartin98/Portfolio/tree/master/Physics/Physics%20Game)  
-[Scripts](https://github.com/JoeMartin98/Portfolio/tree/master/Physics)  
+[Scripts](https://github.com/JoeMartin98/Portfolio/tree/master/Physics)    
+[Demo](https://youtu.be/LKFTHPXWakY)  
 
 ### Advanced Games Programming  
 For this assignment I had to learn how to use the Urho3D engine, and the program a space combat game, that was mulitplayer and used boids.  
