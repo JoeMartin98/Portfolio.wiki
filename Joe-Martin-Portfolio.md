@@ -39,6 +39,8 @@ For this assignment I had to learn how to use the Urho3D engine, and the program
 
 ### Advanced Games Studies  
 This modules was split into two parts. Firstly I was in a group that took part in a panel discussion, the topic being Gaming communities. The second part was to write a game analysis. I chose to write about immersion in Dead by Daylight.  
+[Dead by Daylight Analysis](https://github.com/JoeMartin98/Portfolio/blob/master/Game%20Analysis/Assessment_Item_1.pdf)  
+[Panel Presentation](https://github.com/JoeMartin98/Portfolio/blob/master/Game%20Analysis/Critique.pdf)  
 
 ### Group Project  
 The aim of this module was to create an artefact as a part of a group. The group was 4 people and we decided to create an educational game based on learning about the University of Lincoln.  
